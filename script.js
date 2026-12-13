@@ -138,9 +138,9 @@ document.addEventListener('DOMContentLoaded', () => {
         const stackPositionPx = 0.15 * containerHeight; // pin at 15% top
         const scaleEndPositionPx = 0.06 * containerHeight; // shrink till 6% top
         
-        const itemStackDistance = 28; // px between cards
-        const baseScale = 0.88;
-        const itemScale = 0.035;
+        const itemStackDistance = 24; // px between cards
+        const baseScale = 0.86;
+        const itemScale = cards.length > 1 ? (1 - baseScale) / (cards.length - 1) : 0;
         const blurAmountMultiplier = 2.0; // px of blur per underlying card depth
 
         const endElement = document.querySelector('.scroll-stack-end');
